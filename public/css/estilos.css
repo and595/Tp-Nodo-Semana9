@@ -1,0 +1,51 @@
+:root {
+  --fondo: #f7f7fa;
+  --texto: #1f2430;
+  --principal: #2b5fd9;
+  --borde: #d5d9e3;
+  --error: #b3261e;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: var(--fondo);
+  color: var(--texto);
+  line-height: 1.5;
+}
+
+.encabezado {
+  background: var(--principal);
+  color: #fff;
+  padding: 1rem 1.5rem;
+}
+.encabezado h1 { margin: 0 0 .5rem; font-size: 1.4rem; }
+.encabezado nav a { color: #fff; margin-right: 1rem; }
+
+.contenido { max-width: 800px; margin: 0 auto; padding: 1.5rem; }
+
+.pie { text-align: center; font-size: .8rem; color: #6b7280; padding: 1rem; }
+
+.seccion { text-transform: uppercase; font-size: .75rem; letter-spacing: .05em; color: #6b7280; margin: 0; }
+
+.tarjetas { list-style: none; padding: 0; display: grid; gap: 1rem; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+.tarjeta { background: #fff; border: 1px solid var(--borde); border-radius: 8px; padding: 1rem; }
+.tarjeta h3 { margin-top: 0; font-size: 1.05rem; }
+
+.datos dt { font-weight: 600; }
+.datos dd { margin: 0 0 .5rem; }
+
+.formulario { display: grid; gap: 1rem; max-width: 420px; }
+.formulario label { display: block; font-weight: 600; margin-bottom: .25rem; }
+.formulario input, .formulario select { width: 100%; padding: .5rem; border: 1px solid var(--borde); border-radius: 6px; font: inherit; }
+
+.error { background: #fdecea; color: var(--error); border: 1px solid var(--error); padding: .75rem; border-radius: 6px; }
+
+.boton { display: inline-block; background: var(--principal); color: #fff; padding: .5rem 1rem; border-radius: 6px; border: 0; text-decoration: none; font: inherit; cursor: pointer; }
+
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 3px solid #ffb703;
+  outline-offset: 2px;
+}

@@ -1,0 +1,18 @@
+<p class="seccion"><%= seccion %></p>
+<h2>Reservas</h2>
+
+<% if (reservas.length === 0) { %>
+  <p>Todavía no hay reservas registradas.</p>
+<% } else { %>
+  <ul class="tarjetas">
+    <% reservas.forEach((reserva) => { %>
+      <li class="tarjeta">
+        <h3><%= reserva.sala %> · <%= reserva.turno %></h3>
+        <p><%= reserva.estudiante %> · <%= reserva.fecha %></p>
+        <a href="/reservas/<%= reserva.id %>">Ver detalle</a>
+      </li>
+    <% }) %>
+  </ul>
+<% } %>
+
+<p><a class="boton" href="/reservas/nueva">Nueva reserva</a></p>

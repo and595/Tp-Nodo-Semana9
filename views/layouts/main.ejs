@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title><%= titulo %> | Salas de estudio</title>
+  <link rel="stylesheet" href="/css/estilos.css">
+</head>
+<body>
+  <header class="encabezado">
+    <h1>Salas de estudio</h1>
+    <nav aria-label="Principal">
+      <a href="/">Inicio</a>
+      <a href="/reservas">Reservas</a>
+      <a href="/reservas/nueva">Nueva reserva</a>
+    </nav>
+  </header>
+
+  <main class="contenido">
+    <%- body %>
+  </main>
+
+  <footer class="pie">
+    <p>Solicitud: <%= solicitudId %></p>
+  </footer>
+</body>
+</html>
